@@ -14,4 +14,9 @@ f.close()
 ~~~
 
 ## `project_from_path()` function
-This function parses an XML file and returns a [[Project object|The Project class]].
+This function parses an XML file and returns a [[Project object|The Project class]]:
+
+~~~python3
+import snap_parser
+project = snap_parser.project_from_path("project.xml")
+~~~
