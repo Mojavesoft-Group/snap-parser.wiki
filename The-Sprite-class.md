@@ -1,8 +1,5 @@
 The Sprite class defines a Snap! sprite; here are its properties:
 
-## `data` property
-The data property is a dictionary containing internal information about the sprite. Its contents are not guaranteed to be consistent across versions or project files, so it should not be used in production code.
-
 ## `name` property
 The name of the sprite.
 
