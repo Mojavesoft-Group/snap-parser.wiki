@@ -47,3 +47,9 @@ Usage unknown.
 
 ## `id` property
 Usage unknown; some sort of internal ID.
+
+## `sounds` property
+A list of Sound objects that belong to the sprite.
+
+## `variables` property
+A list of Variable objects that belong to the sprite.
