@@ -1,8 +1,5 @@
 The Stage class corresponds to a stage in a Snap! project; here are its properties.
 
-## `data` property
-The data property is a dictionary containing internal information about the stage. Its contents are not guaranteed to be consistent across versions or project files, so it should not be used in production code.
-
 ## `name` property
 The `name` property is a string containing the name of the stage; by default, this is usually set to _Stage_.
 
