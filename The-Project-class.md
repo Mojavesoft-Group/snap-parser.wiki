@@ -1,7 +1,5 @@
 The `Project` class contains a number of interesting and/or useful property, which are listed here.
 
-## `data` property
-The `data` property is a dictionary containing internal information about the project. Its contents are not guaranteed to be consistent across versions or project files, so it should not be used in production code.
 
 ## `name` property
 The `name` property is the name of the project.
