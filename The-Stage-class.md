@@ -58,4 +58,10 @@ A base-64 URI string representing the pentrails on the stage.
 A list of Sprite objects that use this stage.
 
 ## `costumes` property
-A list of Costume objects that belong to this stage.
+A list of Costume objects that belong to the stage.
+
+## `sounds` property
+A list of Sound objects that belong to the stage.
+
+## `watchers` property
+A list of Watcher objects that are visible on the stage.
