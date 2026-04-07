@@ -1,1 +1,1 @@
-Reference info for classes.
+[[The Project class]]
