@@ -1,13 +1,13 @@
 ## Tutorials
-### [[Loading a project]]
+#### [[Loading a project]]
 
 ## Classes
-### [[The Project class]]
+#### [[The Project class]]
 
-### [[The Scene class]]
+#### [[The Scene class]]
 
-### [[The Stage class]]
+#### [[The Stage class]]
 
-### [[The Sprite class]]
+#### [[The Sprite class]]
 
-### [[The Costume class]]
+#### [[The Costume class]]
